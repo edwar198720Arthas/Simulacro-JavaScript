@@ -1,0 +1,235 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8f1f1;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+a:hover {
+    opacity: 0.85;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom, rgba(163, 149, 149, 0.8), rgba(119, 119, 134, 0.95))
+    
+}
+
+
+.hero-contenido {
+    max-width: 900px;
+}
+
+.titulo-principal {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.titulo {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.subtitulo {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: #cccccc;
+}
+
+.descripcion {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: #aaaaaa;
+}
+
+.texto-secundario {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #777777;
+}
+
+.acciones {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.btn-principal {
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    padding: 12px 32px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-principal:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.btn-secundario {
+    background-color: transparent;
+    border: 1px solid #777777;
+    color: #ffffff;
+    padding: 12px 32px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-secundario:hover {
+    background-color: #ffffff;
+    color: #000000;
+    border-color: #ffffff;
+}
+
+.formulario {
+    background-color: #0a0a0a;
+    border: 1px solid #1a1a1a;
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.campo {
+    margin-bottom: 1.25rem;
+}
+
+.form-control {
+    background-color: #000000;
+    border: 1px solid #333333;
+    color: #ffffff;
+}
+
+.form-control::placeholder {
+    color: #bbbbbb;
+}
+
+.form-control:focus {
+    background-color: #000000;
+    border-color: #ffffff;
+    box-shadow: none;
+    color: #ffffff;
+}
+
+.mensaje-error {
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: #ff4d4d;
+}
+
+.link {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    background-color: #000;
+    color: #555;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* ideas.html */
+.avatar {
+    width: 60px;
+    height: 60px;
+    background-color: #fff;
+    color: rgb(0, 0, 0);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+    #section-ideas  {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        background-color: #333333;
+        padding: 45px 20px;
+        border-radius: 14px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+        width: 100%;
+        max-width: 900px;   /* 🔥 aumenta si la quieres más ancha */
+        margin: 30px auto;
+    }
+
+    .cont-div {
+        display: flex;
+        justify-content: center; /* centra la card */
+        width: 100%;
+        gap: 10px;
+        margin-top: -20px;          
+    }
+
+    #section-ideas textarea {
+        flex: 1;              /* 🔥 ESTO es lo que faltaba */
+        width: auto;
+
+        min-height: 40px;
+        padding: 18px 14px;
+        font-size: 16px;
+        color: #ffffff;
+
+        background-color: #121212;
+        border-radius: 10px;
+        border: 1px solid #ffffff;
+
+        resize: none;
+    }
+
+#categorySelect {
+    background-color: #121212;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+    padding: 5px 14px;
+    font-size: 16px;
+}
+
+#section-ideas button {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#section-ideas button:hover {
+    background-color: #ec9aa9ef;
+}
+
+#section-ideas label {
+    color: #ffffff;
+    font-weight: 600;
+    margin-right: 10px;
+    font-size: 17px;
+}

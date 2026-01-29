@@ -1,0 +1,69 @@
+{
+    "usuer": [
+        {
+            "id": "1",
+            "fullname": "Edwar Rios",
+            "email": "Edwar@gmail.com",
+            "password": "123",
+            "role": "User"
+
+        },
+        {
+            "id": "2",
+            "fullname":"Admin",
+            "email": "Admin@RestorApp.com",
+            "password": "456",
+            "role": "Admin"
+        }
+    ],
+    "products": [
+        {
+            "id": "101",
+            "name": "Classic Beef Burger",
+            "price": "8.99",
+            "category": "Burgers",
+            "description": "Premium beef patty with cheddar cheese, lettuce, ...",
+            "image": "https://www.unileverfoodsolutions.com.co/dam/global-ufs/mcos/NOLA/calcmenu/recipes/col-recipies/fruco-tomate-cocineros/HAMBURGUESA%201200x709.png"
+        },
+        {
+            "id": "102",
+            "name": "Double Bacon Melt",
+            "price": "12.50",
+            "category": "Burgers",
+            "description": "Two patties, crispy bacon, melted swiss cheese, and ...",
+            "image": "https://www.carniceriademadrid.es/wp-content/uploads/2022/09/smash-burger-que-es.jpg"
+        },
+        {
+            "id": "103",
+            "name": "Golden Fries",
+            "price": "3.99",
+            "category": "Sides",
+            "description": "Freshly cut potatoes fried to perfection with sea salt. ",
+            "image": "https://melbournefoodservice.com.au/wp-content/uploads/2021/02/Frozen-French-Fries-Chips.jpg"
+        },
+        {
+            "id": "104",
+            "name": "Cola Zero",
+            "price": "2.50",
+            "category": "Drinks",
+            "description": "Chilled zero sugar cola whit ice and a slice of lemon.",
+            "image": "https://thumbs.dreamstime.com/b/refreshing-iced-cola-lemon-slices-lime-wooden-table-space-text-431620012.jpg"
+        },
+        {
+            "id": "105",
+            "name": "Donut Box",
+            "price": "6.00",
+            "category": "Desserts",
+            "description": "Assorted glazed and frosted donuts. ",
+            "image": "https://thumbs.dreamstime.com/b/assorted-glazed-doughnuts-box-ready-to-eat-share-deliciously-baked-round-sweets-colorful-icing-toppings-like-sprinkles-405866491.jpg"
+        },
+        {
+            "id": "106",
+            "name": "Pepperoni Slice",
+            "price": "4.50",
+            "category": "Pizza",
+            "description": "Large NY style slice with double pepperoni. ",
+            "image": "https://res.cloudinary.com/perkchops/image/upload/q_40,fl_lossy,w_600,/v1654173303/product/202252/mumdtrgzzmar0e7rrppp.jpg"
+        }
+    ]
+}
